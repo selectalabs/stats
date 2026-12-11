@@ -418,7 +418,7 @@
   const FEATURE_NAMES = {
     questions: 'Questions answered by AI', answers_from_schema: 'Answers from the schema (no AI)', sql_runs: 'SQL runs', reports: 'Reports run', comparisons: 'Period comparisons',
     saved_reports: 'Reports saved', saved_questions: 'Questions saved', saved_runs: 'Saved items re-run', export_csv: 'CSV exports', export_xlsx: 'Excel exports', export_pdf: 'PDF exports',
-    emails_sent: 'Results emailed', schedules_created: 'Schedules created', scheduled_sent: 'Scheduled emails sent', scheduled_failed: 'Scheduled emails failed', charts: 'Charts',
+    emails_sent: 'Results emailed', schedules_created: 'Schedules created', scheduled_sent: 'Scheduled emails sent', scheduled_failed: 'Scheduled emails failed', charts: 'Charts', mcp_schema: 'AI tools: names read (MCP)', mcp_queries: 'AI tools: queries run (MCP)',
     popup_opens: 'Shortcut used (popup opened)', copies: 'Copied answers', replaces: 'Replaced text in place', chat_searches: 'Chat searches', chat_imports: 'Chat imports', webchat_opens: 'Web chats opened',
     data_questions: 'Data questions', mode_enhance: 'Mode: Enhance prompt', mode_coding: 'Mode: Coding', mode_polish: 'Mode: Polish', mode_rewrite: 'Mode: Rewrite', mode_translate: 'Mode: Translate', mode_chat: 'Mode: Chat',
   };
